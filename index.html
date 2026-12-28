@@ -47,13 +47,10 @@ li{padding:14px 0;border-top:1px solid var(--line)}
 small{font-size:14px;color:var(--soft)}
 @media(min-width:800px){main .in{grid-template-columns:minmax(0,4fr) minmax(0,5fr);gap:56px;align-items:start}}
 [hidden]{display:none!important}
-#login{max-width:420px;margin:auto;display:grid;gap:14px}
 label{display:grid;gap:5px;font-weight:500}
 input{font:inherit;color:inherit;width:100%;min-height:48px;padding:0 14px;border:2px solid var(--line);border-radius:12px;background:var(--bg)}
 input:focus-visible{outline:3px solid #2f7bff;outline-offset:1px}
 .go{min-height:50px;border:0;border-radius:14px;background:light-dark(#0b6b45,#1c8a5c);color:#fff;font-weight:700}
-.link{min-height:44px;border:0;background:none;text-decoration:underline;text-underline-offset:3px}
-#msg{margin:0;min-height:24px;font-weight:500}
 .get{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:end;margin-bottom:18px}
 .get .go{padding:0 20px}
 </style>
@@ -61,31 +58,21 @@ input:focus-visible{outline:3px solid #2f7bff;outline-offset:1px}
 <body>
 <header><div class="in">
 <h1>Meus jogos</h1>
-<div id="top" hidden>
+<div id="top">
 <div id="draw" aria-label="Dezenas sorteadas"></div>
 <div id="best" aria-live="polite"></div>
 <div id="save" role="status"></div>
 </div>
 </div></header>
 <main>
-<form id="login" hidden>
-<h2 id="lt"></h2>
-<label id="le">E-mail<input id="email" type="email" autocomplete="username" required></label>
-<label id="lp">Senha<input id="pass" type="password" minlength="8" required></label>
-<button class="go" id="send"></button>
-<p id="msg" role="status"></p>
-<button class="link" id="b1" type="button"></button>
-<button class="link" id="b2" type="button"></button>
-</form>
-<div class="in" id="app" hidden>
+<div class="in" id="app">
 <section>
 <form class="get" id="get"><label>Concurso<input id="conc" type="number" inputmode="numeric" min="1" max="99999" required></label><button class="go">Buscar resultado</button></form>
 <div class="head"><h2>Ou toque nas sorteadas</h2><button id="clear" type="button">Limpar</button></div><div id="keys"></div></section>
-<section><div class="head"><h2>Classificação por acertos</h2><button class="link" id="out" type="button">Sair</button></div><ol id="games"></ol>
+<section><div class="head"><h2>Classificação por acertos</h2></div><ol id="games"></ol>
 <small>Quadra, quina e sena são premiadas. Confirme sempre o resultado oficial e guarde o bilhete.</small></section>
 </div>
 </main>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js" integrity="sha384-0w2KAL2YHP6wKOkUDzkCDGgVvfmHnj02DHeQ6XcHOgTfFsGyonKOpShMH1x6nk9o" crossorigin="anonymous"></script>
 <script src="config.js"></script>
 <script src="app.js"></script>
 </body>
