@@ -10,5 +10,7 @@ const JOGOS=[
   ["Divisores grandes", [34, 38, 49, 53, 58, 59]],
   ["Soma dos quadrados", [2, 11, 22, 47, 50, 55]],
   ["Número Pi", [5, 28, 29, 33, 52, 60]],
-  ["Sequência de Collatz", [16, 25, 38, 40, 50, 53]]
+  ["Sequência de Collatz", [16, 25, 38, 40, 50, 53]],
+  ["Soma dá 1666", [4, 8, 9, 12, 20, 31]],
+  ["Produtos dão 1666", [1, 10, 13, 24, 43, 48]]
 ];
